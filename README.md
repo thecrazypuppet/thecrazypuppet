@@ -16,7 +16,7 @@
   <!-- Proyecto destacado -->
 <p align="center">
   <a href="https://github.com/thecrazypuppet/Document-Search">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecrazypuppet&repo=NOMBRE-DEL-REPO&theme=radical&hide_border=true&bg_color=0D1117" alt="Proyecto destacado"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecrazypuppet&repo=Document-Search&theme=radical&hide_border=true&bg_color=0D1117" alt="Proyecto Document-Search"/>
   </a>
 </p>
 
