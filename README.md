@@ -13,6 +13,13 @@
   <img src="https://streak-stats.demolab.com?user=thecrazypuppet&theme=radical&hide_border=true&background=0D1117" alt="Racha de GitHub"/>
 </p>
 
+  <!-- Proyecto destacado -->
+<p align="center">
+  <a href="https://github.com/thecrazypuppet/Document-Search">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecrazypuppet&repo=NOMBRE-DEL-REPO&theme=radical&hide_border=true&bg_color=0D1117" alt="Proyecto destacado"/>
+  </a>
+</p>
+
   <!-- Grafico de actividad -->
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thecrazypuppet&theme=radical" alt="Gráfica de actividad"/>
