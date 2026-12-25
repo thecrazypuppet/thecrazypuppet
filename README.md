@@ -3,6 +3,8 @@
   <!-- Esto es un tabla de Estadisticas -->
   <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=thecrazypuppet&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Estadísticas de GitHub" height="170"/>
+</p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css,git" alt="Lenguajes más usados"/>
 </p>
 <p align="center">
