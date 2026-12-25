@@ -14,6 +14,14 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=thecrazypuppet&theme=react-dark&hide_border=true&area=true" alt="Gráfica de actividad"/>
 </p>
 
+  <!-- Serpiente -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thecrazypuppet/thecrazypuppet/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/thecrazypuppet/thecrazypuppet/output/github-contribution-grid-snake.svg" alt="Serpiente de contribuciones"/>
+  </picture>
+</p>
+
   <!-- Esto es una frase -->
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Frase aleatoria"/>
