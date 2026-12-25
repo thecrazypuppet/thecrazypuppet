@@ -1,5 +1,7 @@
 <div align="center">
-<h1 align="center">Hola, soy Francisco Astorga 👋</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=FE428E&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Francisco+Astorga+%F0%9F%91%8B;Python+%7C+Java+%7C+JavaScript;HTML+%7C+CSS+%7C+Git" alt="Hola, soy Francisco Astorga"/>
+</p>
   <!-- Esto es un tabla de Estadisticas -->
   <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=thecrazypuppet&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Estadísticas de GitHub" height="170"/>
